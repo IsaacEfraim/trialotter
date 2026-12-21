@@ -1,0 +1,27 @@
+# TrialOtter
+
+[**Make a free trial reminder**](https://trialotter.vercel.app/?ref=github) · [Cancellation guides](https://trialotter.vercel.app/guides.html) · [Beta downloads](https://github.com/IsaacEfraim/trialotter/releases)
+
+Turn a free trial confirmation into a calendar reminder. No sign-up, payment card or bank connection. The web tool runs on desktop and mobile. Start with an end date, or paste an English trial confirmation and check the extracted details.
+
+![TrialOtter web tool](preview.png)
+
+## How to try it
+
+1. Open [TrialOtter](https://trialotter.vercel.app/?ref=github), enter a service and choose a date.
+2. Save the reminder. Pick Google Calendar or open the downloaded .ics file in a calendar app.
+3. Check the alert time and review the subscription before your provider's deadline.
+
+## Chrome and Android beta
+
+The [releases page](https://github.com/IsaacEfraim/trialotter/releases) contains builds distributed directly, outside the stores. The Chrome download is an inspectable Manifest V3 extension. To try it, extract the ZIP, open `chrome://extensions`, enable Developer mode, choose Load unpacked and select the extracted folder. Open TrialOtter settings to enable the features you want. Android users can share plain text from a mail app to TrialOtter or enter a date manually. Allow notifications for local reminders.
+
+Site access is optional. Chrome can read visible confirmations on selected sites or an open Gmail message. It needs to be running for timely reminders. Data stays separate on each device. Calendar exports are independent copies.
+
+## What to expect
+
+Most trials require you to cancel with the provider. The experimental Chrome switch for automatic renewal control is off by default. It can act on an open English Stripe portal only when strict checks match. It has passed simulated tests only. Check the provider's confirmation yourself. TrialOtter is independent of the services mentioned.
+
+[Privacy](https://trialotter.vercel.app/privacy.html) · [Report a problem or suggest a provider](https://github.com/IsaacEfraim/trialotter/issues)
+
+Please use fictional examples. Leave out email addresses, receipts, account identifiers and billing URLs.
