@@ -2,6 +2,10 @@
 
 [**Make a free trial reminder**](https://trialotter.vercel.app/?ref=github) · [Cancellation guides](https://trialotter.vercel.app/guides.html) · [Beta downloads](https://github.com/IsaacEfraim/trialotter/releases)
 
+**Know the start date but unsure when the trial ends?** Choose [7 days](https://trialotter.vercel.app/free-trial-calculator.html?days=7), [14 days](https://trialotter.vercel.app/free-trial-calculator.html?days=14), [30 days](https://trialotter.vercel.app/free-trial-calculator.html?days=30) or [another length](https://trialotter.vercel.app/free-trial-calculator.html). Set your start date, check the estimate against your confirmation and save a calendar reminder. Shared calculator links leave out your start date.
+
+[מחשבון סיום תקופת ניסיון](https://trialotter.vercel.app/free-trial-calculator-he.html) · בחרו את תאריך ההרשמה ומספר הימים. בדקו את התאריך המשוער מול הספק ושמרו תזכורת ביומן.
+
 Turn a free trial confirmation into a calendar reminder on desktop or mobile. [Read a screenshot](https://trialotter.vercel.app/?ref=github#screenshot), paste text or enter the date. English and Hebrew recognition runs on your device. No inbox access, sign-up or payment card required.
 
 [תזכורת בעברית](https://trialotter.vercel.app/he.html?ref=github#screenshot) · בחרו צילום מסך של אישור ההרשמה, בדקו את הפרטים והוסיפו תזכורת ליומן לפני החיוב הראשון.
