@@ -6,6 +6,8 @@ Turn a free trial confirmation into a calendar reminder on desktop or mobile. [R
 
 [תזכורת בעברית](https://trialotter.vercel.app/he.html?ref=github#screenshot) · בחרו צילום מסך של אישור ההרשמה, בדקו את הפרטים והוסיפו תזכורת ליומן לפני החיוב הראשון.
 
+Lost the confirmation? [Find trial emails in Gmail](https://trialotter.vercel.app/find-free-trials.html?ref=github) · [חיפוש אישורי הרשמה ב־Gmail](https://trialotter.vercel.app/find-free-trials-he.html?ref=github). Choose a time range and open the search in Gmail. TrialOtter never sees the results.
+
 ![TrialOtter web tool](preview.png)
 
 ## How to try it
