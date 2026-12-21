@@ -2,13 +2,15 @@
 
 [**Make a free trial reminder**](https://trialotter.vercel.app/?ref=github) · [Cancellation guides](https://trialotter.vercel.app/guides.html) · [Beta downloads](https://github.com/IsaacEfraim/trialotter/releases)
 
-Turn a free trial confirmation into a calendar reminder. No sign-up, payment card or bank connection. The web tool runs on desktop and mobile. Start with an end date, or paste an English trial confirmation and check the extracted details.
+Turn a free trial confirmation into a calendar reminder on desktop or mobile. [Read a screenshot](https://trialotter.vercel.app/?ref=github#screenshot), paste text or enter the date. English and Hebrew recognition runs on your device. No inbox access, sign-up or payment card required.
+
+[תזכורת בעברית](https://trialotter.vercel.app/he.html?ref=github#screenshot) · בחרו צילום מסך של אישור ההרשמה, בדקו את הפרטים והוסיפו תזכורת ליומן לפני החיוב הראשון.
 
 ![TrialOtter web tool](preview.png)
 
 ## How to try it
 
-1. Open [TrialOtter](https://trialotter.vercel.app/?ref=github), enter a service and choose a date.
+1. Open [TrialOtter](https://trialotter.vercel.app/?ref=github) and check the service, end date and price against your confirmation.
 2. Save the reminder. Pick Google Calendar or open the downloaded .ics file in a calendar app.
 3. Check the alert time and review the subscription before your provider's deadline.
 
